@@ -37,7 +37,7 @@ I enjoy developing practical software solutions, automation tools, and intellige
 - Integrating Machine Learning, Deep Learning and Generative AI models into Streamlit applications.
 - Developing efficient, maintainable and scalable software solutions.
 
-## 🎯 My Goal
+## 💡 Professional Aspiration
 
 My goal is to become a highly skilled Software Engineer and AI/ML Developer, contribute to innovative products, solve challenging engineering problems, and build technology that creates a meaningful impact on millions of users worldwide.
 
