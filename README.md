@@ -6,9 +6,18 @@
 
 ## 💫 About Me
 
-Hi, I'm **Atharv Tushar Bhosale**, a passionate software developer and technology enthusiast with a strong interest in **Software Engineering, Data Science, Artificial Intelligence, Machine Learning, Automation and Deep Learning**.
+Hi, I'm **Atharv Tushar Bhosale**, a Computer Engineering graduate (B.E., 9.26 CGPA) and passionate software developer with a strong interest in **Software Engineering, Data Science, Artificial Intelligence, Machine Learning, Deep Learning and Automation**.
 
-I enjoy developing practical software solutions, automation tools, and intelligent applications that solve real-world problems. I believe in continuous learning and strengthening my technical skills through hands-on projects and consistent coding practice.
+I enjoy building practical software, automation tools and intelligent applications that solve real-world problems. I believe in continuous learning, so I strengthen my skills through hands-on projects and consistent daily coding practice, with **1000+ programs** solved and committed to GitHub since June 2026.
+
+My work combines two areas I enjoy:
+
+- **Data Science & AI:** end-to-end machine learning, deep learning (CNN, RNN, LSTM), NLP and generative AI with LLMs and RAG.
+- **Systems & Software Engineering:** operating system concepts, socket programming, multithreading and data structures in C, C++, Java and Python.
+
+📄 Co-author of an **IEEE-published research paper** on multimodal text summarization for Hindi and English.
+
+📫 Open to entry-level **Data Scientist, Machine Learning and Software Engineer** opportunities.
 
 ## 💻 Technical Interests & Skills
 
