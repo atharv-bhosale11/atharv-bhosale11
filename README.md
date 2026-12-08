@@ -48,7 +48,7 @@ My work combines two areas I enjoy:
 
 ## 💡 Professional Aspiration
 
-My goal is to become a highly skilled Software Engineer and AI/ML Developer, contribute to innovative products, solve challenging engineering problems, and build technology that creates a meaningful impact on millions of users worldwide.
+My goal is to become a highly skilled Software Engineer and AI/ML Developer, contribute to innovative products, solve challenging engineering problems and build technology that creates a meaningful impact on millions of users worldwide.
 
 ---
 
