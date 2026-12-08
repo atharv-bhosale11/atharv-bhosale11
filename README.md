@@ -93,15 +93,31 @@ My goal is to become a highly skilled Software Engineer and AI/ML Developer, con
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=atharv-bhosale11&theme=chartreuse-dark&show_icons=true)
+<div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=atharv-bhosale11&theme=chartreuse-dark)
+  <img src="https://github-stats-extended.vercel.app/api?username=atharv-bhosale11&theme=chartreuse-dark&show_icons=true" height="180" alt="GitHub Statistics" />
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=atharv-bhosale11&theme=chartreuse-dark&layout=compact)
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=atharv-bhosale11&theme=chartreuse-dark" height="180" alt="GitHub Contribution Streak" />
+
+</div>
+
+## 💻 Most Used Languages
+
+<div align="center">
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=atharv-bhosale11&theme=chartreuse-dark&layout=compact" height="180" alt="Most Used Programming Languages" />
+
+</div>
 
 ---
+
+<div align="center">
+
+  **Building consistently. Learning continuously. Improving every day.** 🚀
+
+</div>
 
 ## 📈 GitHub Contribution Graph
 
