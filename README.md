@@ -21,7 +21,7 @@ My work combines two areas I enjoy:
 
 ## 💻 Technical Interests & Skills
 
-- **Programming:** Java, Python, C | DSA, OOP, Problem Solving
+- **Programming:** Java, Python, C | DSA, OOPs, Problem Solving
 - **Software Engineering:** Software Development, Automation
 - **AI & Machine Learning:** Supervised & Unsupervised Learning, Predictive Modeling
 - **Deep Learning:** Neural Networks, ANN, CNN, RNN, LSTM
